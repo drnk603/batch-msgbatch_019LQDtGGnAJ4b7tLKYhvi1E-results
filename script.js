@@ -102,11 +102,11 @@
   }
 
   function initActiveMenu() {
-    const currentPath = window.location.pathname.replace(/^//, '') || 'index.html';
+    const currentPath = window.location.pathname.replace(/^\/\//, '') || 'index.html';
     const navLinks = document.querySelectorAll('.nav-link');
 
     navLinks.forEach(link => {
-      const linkPath = (link.getAttribute('href') || '').replace(/^.?//, '');
+      const linkPath = (link.getAttribute('href') || '').replace(/^.?\//, '');
       
       if (currentPath === 'index.html' || currentPath === '') {
         if (linkPath === 'index.html' || linkPath === '' || linkPath === '/') {
